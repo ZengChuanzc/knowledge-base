@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-11-08T06:47:12.737153",
+  "last_updated": "2026-11-15T07:18:05.254693",
   "articles": [
     {
       "url": "https://www.oschina.net/news/471482",
@@ -540,6 +540,13 @@
       "slug": "开源接口平台-apigo-v6-5-0-发布-全面升级-jdk-25-sql2api-mcp-接入重新定义接口开发",
       "file_path": "docs/articles/2026/11/2026-11-05-开源接口平台-apigo-v6-5-0-发布-全面升级-jdk-25-sql2api-mcp-接入重新定义接口开发.md",
       "generated_at": "2026-11-08T06:47:12.737143"
+    },
+    {
+      "url": "https://spring.io/blog/2026/11/09/spring-ai-2-1-0-RC2-available-now",
+      "title": "Spring AI 2.1.0-RC2 发布：DecisionModel 让大模型输出「可控可测」，工具调用流式化再进一步",
+      "slug": "spring-ai-2-1-0-rc2-发布-decisionmodel-让大模型输出-可控可测-工具调用流式化再进一步",
+      "file_path": "docs/articles/2026/11/2026-11-09-spring-ai-2-1-0-rc2-发布-decisionmodel-让大模型输出-可控可测-工具调用流式化再进一步.md",
+      "generated_at": "2026-11-15T07:18:05.254683"
     }
   ]
 }

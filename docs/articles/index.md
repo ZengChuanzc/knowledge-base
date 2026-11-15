@@ -14,6 +14,16 @@ outline: deep
 
 <div class="article-list-auto" id="article-list-container">
   <div class="article-page-item">
+<div class="article-item" onclick="location.href='/knowledge-base/articles/2026/11/2026-11-09-spring-ai-2-1-0-rc2-发布-decisionmodel-让大模型输出-可控可测-工具调用流式化再进一步.html'">
+  <span class="article-meta-date">11月9日</span>
+  <span class="article-source">Spring Blog</span>
+  <h3><a href="/knowledge-base/articles/2026/11/2026-11-09-spring-ai-2-1-0-rc2-发布-decisionmodel-让大模型输出-可控可测-工具调用流式化再进一步.html">Spring AI 2.1.0-RC2 发布：DecisionModel 让大模型输出「可控可测」，工具调用流式化再进一步</a></h3>
+  <p class="article-desc">Spring AI 2.1.0-RC2 引入 DecisionModel 将大模型的自由文本输出收敛为强类型决策结果，同时补齐工具调用增量流式、预计算 Embedding 多向量库支持与新版 MCP 协议服务端能力。</p>
+  <div class="article-tags"><span class="article-tag">Java</span> <span class="article-tag">Spring AI</span> <span class="article-tag">Spring Boot</span> <span class="article-tag">LLM</span></div>
+</div>
+  </div>
+
+  <div class="article-page-item">
 <div class="article-item" onclick="location.href='/knowledge-base/articles/2026/11/2026-11-05-开源接口平台-apigo-v6-5-0-发布-全面升级-jdk-25-sql2api-mcp-接入重新定义接口开发.html'">
   <span class="article-meta-date">11月5日</span>
   <span class="article-source">开源中国</span>
