@@ -14,6 +14,36 @@ outline: deep
 
 <div class="article-list-auto" id="article-list-container">
   <div class="article-page-item">
+<div class="article-item" onclick="location.href='/knowledge-base/articles/2026/11/2026-11-20-spring-ai-2-1-0-ga-发布-mcp-无状态协议-决策模型与富消息模型三大杀器落地.html'">
+  <span class="article-meta-date">11月20日</span>
+  <span class="article-source">Spring Blog</span>
+  <h3><a href="/knowledge-base/articles/2026/11/2026-11-20-spring-ai-2-1-0-ga-发布-mcp-无状态协议-决策模型与富消息模型三大杀器落地.html">Spring AI 2.1.0 GA 发布：MCP 无状态协议、决策模型与富消息模型三大杀器落地</a></h3>
+  <p class="article-desc">Spring AI 2.1.0 GA 基于 Spring Boot 4.2 发布，带来 MCP 2026-07-28 无状态协议支持、全新 Decision Models 决策模型 API 以及支持有序 Part 的富消息模型，共 430+ 提交、86 位贡献者参与。</p>
+  <div class="article-tags"><span class="article-tag">Java</span> <span class="article-tag">Spring Boot</span> <span class="article-tag">Spring AI</span> <span class="article-tag">MCP</span></div>
+</div>
+  </div>
+
+  <div class="article-page-item">
+<div class="article-item" onclick="location.href='/knowledge-base/articles/2026/11/2026-11-19-90-代码由-ai-写-还能同时跑上百个-agent-claude-code-团队靠的是-验证回路.html'">
+  <span class="article-meta-date">11月19日</span>
+  <span class="article-source">开源中国</span>
+  <h3><a href="/knowledge-base/articles/2026/11/2026-11-19-90-代码由-ai-写-还能同时跑上百个-agent-claude-code-团队靠的是-验证回路.html">90% 代码由 AI 写，还能同时跑上百个 Agent？Claude Code 团队靠的是「验证回路」</a></h3>
+  <p class="article-desc">Claude Code 团队 90% 代码由 Claude 编写评审，其核心方法论是给 Agent 建立「验证回路」——没有验证回路只能同时跑一两个，有了验证回路可以并行几十上百个。</p>
+  <div class="article-tags"><span class="article-tag">AI Agent</span> <span class="article-tag">Claude Code</span> <span class="article-tag">验证回路</span> <span class="article-tag">Java</span></div>
+</div>
+  </div>
+
+  <div class="article-page-item">
+<div class="article-item" onclick="location.href='/knowledge-base/articles/2026/11/2026-11-18-java-也逃不过内存损坏-深挖-base64-解码器漏洞-java4shell-cve-2026-114938.html'">
+  <span class="article-meta-date">11月18日</span>
+  <span class="article-source">开源中国</span>
+  <h3><a href="/knowledge-base/articles/2026/11/2026-11-18-java-也逃不过内存损坏-深挖-base64-解码器漏洞-java4shell-cve-2026-114938.html">Java 也逃不过内存损坏？深挖 Base64 解码器漏洞 Java4Shell（CVE-2026-114938）</a></h3>
+  <p class="article-desc">Calif 安全团队在 Java Base64 解码器的 native 实现中发现内存损坏漏洞 CVE-2026-114938（代号 Java4Shell），再次证明 Java 的『内存安全』护城河在 JNI/C++ 底层代码面前并非坚不可摧。</p>
+  <div class="article-tags"><span class="article-tag">Java</span> <span class="article-tag">安全漏洞</span> <span class="article-tag">JNI</span> <span class="article-tag">Base64</span></div>
+</div>
+  </div>
+
+  <div class="article-page-item">
 <div class="article-item" onclick="location.href='/knowledge-base/articles/2026/11/2026-11-09-spring-ai-2-1-0-rc2-发布-decisionmodel-让大模型输出-可控可测-工具调用流式化再进一步.html'">
   <span class="article-meta-date">11月9日</span>
   <span class="article-source">Spring Blog</span>

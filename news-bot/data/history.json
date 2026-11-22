@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-11-15T07:18:05.254693",
+  "last_updated": "2026-11-22T07:35:19.851704",
   "articles": [
     {
       "url": "https://www.oschina.net/news/471482",
@@ -547,6 +547,27 @@
       "slug": "spring-ai-2-1-0-rc2-发布-decisionmodel-让大模型输出-可控可测-工具调用流式化再进一步",
       "file_path": "docs/articles/2026/11/2026-11-09-spring-ai-2-1-0-rc2-发布-decisionmodel-让大模型输出-可控可测-工具调用流式化再进一步.md",
       "generated_at": "2026-11-15T07:18:05.254683"
+    },
+    {
+      "url": "https://spring.io/blog/2026/11/20/spring-ai-2-1-0-GA-available-now",
+      "title": "Spring AI 2.1.0 GA 发布：MCP 无状态协议、决策模型与富消息模型三大杀器落地",
+      "slug": "spring-ai-2-1-0-ga-发布-mcp-无状态协议-决策模型与富消息模型三大杀器落地",
+      "file_path": "docs/articles/2026/11/2026-11-20-spring-ai-2-1-0-ga-发布-mcp-无状态协议-决策模型与富消息模型三大杀器落地.md",
+      "generated_at": "2026-11-22T07:34:56.178018"
+    },
+    {
+      "url": "https://www.oschina.net/news/503646/java4shell-write-once-rce-everywhere",
+      "title": "Java 也逃不过内存损坏？深挖 Base64 解码器漏洞 Java4Shell（CVE-2026-114938）",
+      "slug": "java-也逃不过内存损坏-深挖-base64-解码器漏洞-java4shell-cve-2026-114938",
+      "file_path": "docs/articles/2026/11/2026-11-18-java-也逃不过内存损坏-深挖-base64-解码器漏洞-java4shell-cve-2026-114938.md",
+      "generated_at": "2026-11-22T07:35:08.177815"
+    },
+    {
+      "url": "https://www.oschina.net/news/503667/claude-dev-how-the-claude-code-team-thinks-about-verification",
+      "title": "90% 代码由 AI 写，还能同时跑上百个 Agent？Claude Code 团队靠的是「验证回路」",
+      "slug": "90-代码由-ai-写-还能同时跑上百个-agent-claude-code-团队靠的是-验证回路",
+      "file_path": "docs/articles/2026/11/2026-11-19-90-代码由-ai-写-还能同时跑上百个-agent-claude-code-团队靠的是-验证回路.md",
+      "generated_at": "2026-11-22T07:35:19.851696"
     }
   ]
 }
