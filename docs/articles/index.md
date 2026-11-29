@@ -14,6 +14,26 @@ outline: deep
 
 <div class="article-list-auto" id="article-list-container">
   <div class="article-page-item">
+<div class="article-item" onclick="location.href='/knowledge-base/articles/2026/11/2026-11-26-spring-ai-2-1-决策模型-让-llm-输出-是-否-多确定-的类型化答案.html'">
+  <span class="article-meta-date">11月26日</span>
+  <span class="article-source">Spring Blog</span>
+  <h3><a href="/knowledge-base/articles/2026/11/2026-11-26-spring-ai-2-1-决策模型-让-llm-输出-是-否-多确定-的类型化答案.html">Spring AI 2.1 决策模型：让 LLM 输出「是/否/多确定」的类型化答案</a></h3>
+  <p class="article-desc">Spring AI 2.1 引入专门的 Decision Models，用小而快的模型替代通用 Chat Model 完成分类与评估任务，直接返回 boolean、enum 或带概率的数值，显著降低延迟与成本。</p>
+  <div class="article-tags"><span class="article-tag">Java</span> <span class="article-tag">Spring AI</span> <span class="article-tag">LLM</span> <span class="article-tag">Decision Models</span></div>
+</div>
+  </div>
+
+  <div class="article-page-item">
+<div class="article-item" onclick="location.href='/knowledge-base/articles/2026/11/2026-11-24-spring-ai-2-0-tool-calling-入门-让大模型安全可控地调用你的-java-方法.html'">
+  <span class="article-meta-date">11月24日</span>
+  <span class="article-source">Baeldung</span>
+  <h3><a href="/knowledge-base/articles/2026/11/2026-11-24-spring-ai-2-0-tool-calling-入门-让大模型安全可控地调用你的-java-方法.html">Spring AI 2.0 Tool Calling 入门：让大模型安全可控地调用你的 Java 方法</a></h3>
+  <p class="article-desc">Spring AI 2.0 的 Tool Calling 让 LLM 能按需调用 Java 方法，本文讲解如何配置工具、控制可用范围与执行时机，实现安全可控的函数调用。</p>
+  <div class="article-tags"><span class="article-tag">Java</span> <span class="article-tag">Spring Boot</span> <span class="article-tag">Spring AI</span> <span class="article-tag">Tool Calling</span></div>
+</div>
+  </div>
+
+  <div class="article-page-item">
 <div class="article-item" onclick="location.href='/knowledge-base/articles/2026/11/2026-11-20-spring-ai-2-1-0-ga-发布-mcp-无状态协议-决策模型与富消息模型三大杀器落地.html'">
   <span class="article-meta-date">11月20日</span>
   <span class="article-source">Spring Blog</span>

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-11-22T07:35:19.851704",
+  "last_updated": "2026-11-29T08:02:20.842201",
   "articles": [
     {
       "url": "https://www.oschina.net/news/471482",
@@ -568,6 +568,20 @@
       "slug": "90-代码由-ai-写-还能同时跑上百个-agent-claude-code-团队靠的是-验证回路",
       "file_path": "docs/articles/2026/11/2026-11-19-90-代码由-ai-写-还能同时跑上百个-agent-claude-code-团队靠的是-验证回路.md",
       "generated_at": "2026-11-22T07:35:19.851696"
+    },
+    {
+      "url": "https://www.baeldung.com/spring-ai-2-tool-calling",
+      "title": "Spring AI 2.0 Tool Calling 入门：让大模型安全可控地调用你的 Java 方法",
+      "slug": "spring-ai-2-0-tool-calling-入门-让大模型安全可控地调用你的-java-方法",
+      "file_path": "docs/articles/2026/11/2026-11-24-spring-ai-2-0-tool-calling-入门-让大模型安全可控地调用你的-java-方法.md",
+      "generated_at": "2026-11-29T08:02:09.770194"
+    },
+    {
+      "url": "https://spring.io/blog/2026/11/26/spring-ai-decision-models-guardrails-judges",
+      "title": "Spring AI 2.1 决策模型：让 LLM 输出「是/否/多确定」的类型化答案",
+      "slug": "spring-ai-2-1-决策模型-让-llm-输出-是-否-多确定-的类型化答案",
+      "file_path": "docs/articles/2026/11/2026-11-26-spring-ai-2-1-决策模型-让-llm-输出-是-否-多确定-的类型化答案.md",
+      "generated_at": "2026-11-29T08:02:20.842191"
     }
   ]
 }
