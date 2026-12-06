@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-11-29T08:02:20.842201",
+  "last_updated": "2026-12-06T08:20:34.503261",
   "articles": [
     {
       "url": "https://www.oschina.net/news/471482",
@@ -582,6 +582,27 @@
       "slug": "spring-ai-2-1-决策模型-让-llm-输出-是-否-多确定-的类型化答案",
       "file_path": "docs/articles/2026/11/2026-11-26-spring-ai-2-1-决策模型-让-llm-输出-是-否-多确定-的类型化答案.md",
       "generated_at": "2026-11-29T08:02:20.842191"
+    },
+    {
+      "url": "https://spring.io/blog/2026/12/03/spring-ai-agent-announcement",
+      "title": "Spring AI Agent 正式亮相：为 Java 与 Kotlin 带来类型安全的 Agentic 基础设施",
+      "slug": "spring-ai-agent-正式亮相-为-java-与-kotlin-带来类型安全的-agentic-基础设施",
+      "file_path": "docs/articles/2026/12/2026-12-03-spring-ai-agent-正式亮相-为-java-与-kotlin-带来类型安全的-agentic-基础设施.md",
+      "generated_at": "2026-12-06T08:20:16.622428"
+    },
+    {
+      "url": "https://www.infoq.com/news/2026/12/datadog-java-report-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "title": "Datadog 实测数据揭秘：Java 生态正在发生的 5 个真实变革",
+      "slug": "datadog-实测数据揭秘-java-生态正在发生的-5-个真实变革",
+      "file_path": "docs/articles/2026/12/2026-12-02-datadog-实测数据揭秘-java-生态正在发生的-5-个真实变革.md",
+      "generated_at": "2026-12-06T08:20:26.146312"
+    },
+    {
+      "url": "https://spring.io/blog/2026/12/01/stream-source-announcement",
+      "title": "Spring 新项目 Stream-Source 解析：当 Virtual Thread 遇上数据流，阻塞式栈的春天来了？",
+      "slug": "spring-新项目-stream-source-解析-当-virtual-thread-遇上数据流-阻塞式栈的春天来了",
+      "file_path": "docs/articles/2026/12/2026-12-01-spring-新项目-stream-source-解析-当-virtual-thread-遇上数据流-阻塞式栈的春天来了.md",
+      "generated_at": "2026-12-06T08:20:34.503255"
     }
   ]
 }

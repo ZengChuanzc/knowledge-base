@@ -14,6 +14,36 @@ outline: deep
 
 <div class="article-list-auto" id="article-list-container">
   <div class="article-page-item">
+<div class="article-item" onclick="location.href='/knowledge-base/articles/2026/12/2026-12-03-spring-ai-agent-正式亮相-为-java-与-kotlin-带来类型安全的-agentic-基础设施.html'">
+  <span class="article-meta-date">12月3日</span>
+  <span class="article-source">Spring Blog</span>
+  <h3><a href="/knowledge-base/articles/2026/12/2026-12-03-spring-ai-agent-正式亮相-为-java-与-kotlin-带来类型安全的-agentic-基础设施.html">Spring AI Agent 正式亮相：为 Java 与 Kotlin 带来类型安全的 Agentic 基础设施</a></h3>
+  <p class="article-desc">Spring AI 团队发布全新项目 Spring AI Agent，基于 Spring AI 2.1 提供类型安全的 Agent 构建基础设施，支持图编排、持久化与 A2A 协议互操作，目前处于实验孵化阶段，计划于 2027 年并入 Spring AI 3.0。</p>
+  <div class="article-tags"><span class="article-tag">Spring AI</span> <span class="article-tag">Java</span> <span class="article-tag">Kotlin</span> <span class="article-tag">AI Agent</span></div>
+</div>
+  </div>
+
+  <div class="article-page-item">
+<div class="article-item" onclick="location.href='/knowledge-base/articles/2026/12/2026-12-02-datadog-实测数据揭秘-java-生态正在发生的-5-个真实变革.html'">
+  <span class="article-meta-date">12月2日</span>
+  <span class="article-source">InfoQ</span>
+  <h3><a href="/knowledge-base/articles/2026/12/2026-12-02-datadog-实测数据揭秘-java-生态正在发生的-5-个真实变革.html">Datadog 实测数据揭秘：Java 生态正在发生的 5 个真实变革</a></h3>
+  <p class="article-desc">Datadog 基于真实遥测数据而非问卷调研，揭示了 Java 版本升级、框架选型、GC 策略等生态趋势的真实面貌。</p>
+  <div class="article-tags"><span class="article-tag">Java</span> <span class="article-tag">Datadog</span> <span class="article-tag">可观测性</span> <span class="article-tag">JDK</span></div>
+</div>
+  </div>
+
+  <div class="article-page-item">
+<div class="article-item" onclick="location.href='/knowledge-base/articles/2026/12/2026-12-01-spring-新项目-stream-source-解析-当-virtual-thread-遇上数据流-阻塞式栈的春天来了.html'">
+  <span class="article-meta-date">12月1日</span>
+  <span class="article-source">Spring Blog</span>
+  <h3><a href="/knowledge-base/articles/2026/12/2026-12-01-spring-新项目-stream-source-解析-当-virtual-thread-遇上数据流-阻塞式栈的春天来了.html">Spring 新项目 Stream-Source 解析：当 Virtual Thread 遇上数据流，阻塞式栈的春天来了？</a></h3>
+  <p class="article-desc">Spring 团队推出 Stream-Source 项目，借助 Virtual Thread 与 Structured Concurrency，让数据流处理回归简单直观的阻塞式编程模型，重新定义 Java 并发栈。</p>
+  <div class="article-tags"><span class="article-tag">Java</span> <span class="article-tag">Spring</span> <span class="article-tag">Virtual Thread</span> <span class="article-tag">Project Loom</span></div>
+</div>
+  </div>
+
+  <div class="article-page-item">
 <div class="article-item" onclick="location.href='/knowledge-base/articles/2026/11/2026-11-26-spring-ai-2-1-决策模型-让-llm-输出-是-否-多确定-的类型化答案.html'">
   <span class="article-meta-date">11月26日</span>
   <span class="article-source">Spring Blog</span>
